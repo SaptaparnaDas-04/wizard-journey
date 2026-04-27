@@ -1,0 +1,302 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1a1a1a, #4b0000);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: gold;
+}
+
+/* Magical glow effect */
+h1 {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 20px gold; }
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gold;
+    display: none;
+}
+
+.question {
+    margin: 20px 0;
+    text-align: left;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: orange;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 20px;
+    color: lightgreen;
+}
+
+/* Page system */
+.page {
+    display: none;
+    padding: 50px;
+    opacity: 0;
+     transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.page.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#page2 {
+    color: white;
+}
+
+/* ✨ Floating Animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Example floating object */
+.float {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    animation: float 3s ease-in-out infinite;
+}
+
+.active {
+    display: block;
+}
+
+#schoolResult {
+    margin-top: 20px;
+    font-size: 18px;
+    color: lightgreen;
+}
+
+/* Common floating style */
+.float {
+    position: fixed;
+    pointer-events: none; /* so buttons still clickable */
+    z-index: 0;
+}
+
+/* 🧹 Broom animation */
+.broom {
+    width: 120px;
+    bottom: 50px;
+    left: -150px;
+    animation: flyBroom 12s linear infinite;
+}
+
+@keyframes flyBroom {
+    0% {
+        transform: translateX(0) translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateX(50vw) translateY(-40px) rotate(10deg);
+    }
+    100% {
+        transform: translateX(110vw) translateY(0) rotate(0deg);
+    }
+}
+
+/* 🦉 Owl floating */
+/* Base owl style */
+.owl {
+    position: fixed;
+    width: 120px;
+    z-index: 10;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Top-left owl */
+.top-left {
+    top: 20px;
+    left: 20px;
+}
+
+/* Bottom-right owl */
+.bottom-right {
+    bottom: 20px;
+    right: 20px;
+    transform: scaleX(-1); /* mirror effect */
+}
+
+/* Floating animation */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.container, .page {
+    position: relative;
+    z-index: 2;
+}
+
+.owl {
+    filter: drop-shadow(0 0 10px gold);
+}
+
+.container,
+.question {
+    display: block;
+}
+
+/* ✨ Result animation */
+.result-animate {
+    animation: magicAppear 1s ease forwards;
+}
+
+/* Keyframes */
+@keyframes magicAppear {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+        filter: blur(5px);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.1);
+        filter: blur(0);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* 🌟 Glow effect */
+#result, #schoolResult, #quidditchResult {
+    font-size: 22px;
+    font-weight: medium;
+    color: rgb(227, 196, 21);
+    text-shadow: 0 0 10px rgb(139, 124, 41), 0 0 20px rgb(181, 125, 22);
+}
+
+.profile-card {
+    max-width: 400px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(0,0,0,0.8);
+    border-radius: 15px;
+    box-shadow: 0 0 20px gold;
+    text-align: center;
+    animation: cardAppear 1s ease;
+}
+
+.profile-card h1 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.profile-card p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.profile-card span {
+    color: lightgreen;
+    font-weight: bold;
+}
+
+/* ✨ Animation */
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.profile-img {
+    width: 120px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 15px gold;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Wand result styling */
+#wandResult {
+    font-size: 20px;
+    margin-top: 15px;
+    color: violet;
+    text-shadow: 0 0 10px purple;
+}
+
+#patronusResult {
+    font-size: 20px;
+    margin-top: 15px;
+    color: cyan;
+    text-shadow: 0 0 10px lightblue;
+}
+
+#subjectResult {
+    font-size: 20px;
+    margin-top: 15px;
+    color: lightgreen;
+    text-shadow: 0 0 10px lime;
+}
+
+#careerResult {
+    font-size: 20px;
+    margin-top: 15px;
+    color: orange;
+    text-shadow: 0 0 10px red;
+}
+
+.sparkle {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: gold;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: sparkle 0.8s linear forwards;
+}
+
+@keyframes sparkle {
+  0% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.3) translateY(-20px);
+    opacity: 0;
+  }
+}
+
