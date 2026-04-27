@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Wizard Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="broom.png" class="float broom">
+    <img src="owl.png" class="owl top-left" alt="owl">
+    <img src="owl.png" class="owl bottom-right" alt="owl">
+    
+    <!-- Page 1 -->
+    <div class="page active" id="page1">
+        <h1>Choose Your Wizard School 🧙</h1>
+        <div class="container">
+            <form id="schoolForm">
+
+                <div class="question">
+                    <p>1. What kind of learning environment do you prefer?</p>
+                    <label><input type="radio" name="q1" value="hogwarts"> Adventurous & magical</label><br>
+                    <label><input type="radio" name="q1" value="beauxbatons"> Elegant & disciplined</label><br>
+                    <label><input type="radio" name="q1" value="durmstrang"> Strong & intense</label><br>
+                </div>
+
+                <div class="question">
+                    <p>2. What quality defines you best?</p>
+                    <label><input type="radio" name="q2" value="hogwarts"> Courage</label><br>
+                    <label><input type="radio" name="q2" value="beauxbatons"> Grace</label><br>
+                    <label><input type="radio" name="q2" value="durmstrang"> Power</label><br>
+                </div>
+
+                <div class="question">
+                    <p>3. Pick a magical preference:</p>
+                    <label><input type="radio" name="q3" value="hogwarts"> Variety of magic</label><br>
+                    <label><input type="radio" name="q3" value="beauxbatons"> Beauty & precision</label><br>
+                    <label><input type="radio" name="q3" value="durmstrang"> Dark & advanced magic</label><br>
+                </div>
+
+                <div class="question">
+                    <p>4. What do you value most?</p>
+                    <label><input type="radio" name="q4" value="hogwarts"> Bravery & friendship</label><br>
+                    <label><input type="radio" name="q4" value="beauxbatons"> Elegance & discipline</label><br>
+                    <label><input type="radio" name="q4" value="durmstrang"> Power & strength</label><br>
+                </div>
+
+                <button type="button" onclick="selectSchool()">Next</button>
+
+            </form>
+
+            <div id="schoolResult"></div>
+        </div>
+    </div>
+
+    <!-- Page 2 -->
+    <div class="page" id="page2"> 
+        <h1>🧙 Hogwarts House Sorting</h1>
+            <div class="container">
+                <form id="quizForm">
+
+                    <div class="question">
+                        <p>1. What quality do you value most?</p>
+                        <label><input type="radio" name="q1" value="gryff"> Bravery</label><br>
+                        <label><input type="radio" name="q1" value="raven"> Intelligence</label><br>
+                        <label><input type="radio" name="q1" value="huff"> Loyalty</label><br>
+                        <label><input type="radio" name="q1" value="slyth"> Ambition</label><br>
+                    </div>
+
+                    <div class="question">
+                        <p>2. What would you do in a difficult situation?</p>
+                        <label><input type="radio" name="q2" value="gryff"> Face it boldly</label><br>
+                        <label><input type="radio" name="q2" value="raven"> Think smartly</label><br>
+                        <label><input type="radio" name="q2" value="huff"> Help others</label><br>
+                        <label><input type="radio" name="q2" value="slyth"> Use strategy</label><br>   
+                    </div>
+
+                    <div class="question">
+                        <p>3. Choose your favorite activity:</p>
+                        <label><input type="radio" name="q3" value="gryff"> Adventure</label><br>
+                        <label><input type="radio" name="q3" value="raven"> Reading</label><br>
+                        <label><input type="radio" name="q3" value="huff"> Friends time</label><br>
+                        <label><input type="radio" name="q3" value="slyth"> Planning success</label><br>
+                    </div>
+
+                    <div class="question">
+                        <p>4. Which class would you enjoy the most?</p>
+                        <label><input type="radio" name="q4" value="gryff"> Defense Against the Dark Arts</label><br>
+                        <label><input type="radio" name="q4" value="raven"> Charms</label><br>
+                        <label><input type="radio" name="q4" value="huff"> Herbology</label><br>
+                        <label><input type="radio" name="q4" value="slyth"> Potions</label><br>   
+                    </div>
+
+                    <div class="question">
+                        <p>5. You find a lost wallet. what should you do?</p>
+                        <label><input type="radio" name="q5" value="gryff"> Chase the owner down immediately</label><br>
+                        <label><input type="radio" name="q5" value="raven"> Try to identify the owner logically</label><br>
+                        <label><input type="radio" name="q5" value="huff"> Safely return it without expecting anything</label><br>
+                        <label><input type="radio" name="q5" value="slyth"> Consider if there’s anything useful inside first</label><br>   
+                    </div>
+
+                    <div class="question">
+                        <p>6. Your biggest weakness is?</p>
+                        <label><input type="radio" name="q6" value="gryff"> Impulsiveness</label><br>
+                        <label><input type="radio" name="q6" value="raven"> Overthinking</label><br>
+                        <label><input type="radio" name="q6" value="huff"> Being too trusting</label><br>
+                        <label><input type="radio" name="q6" value="slyth"> Manipulativeness</label><br>   
+                    </div>
+
+                    <div class="question">
+                        <p>7. Pick a magical creature:</p>
+                        <label><input type="radio" name="q7" value="gryff"> Phoenix</label><br>
+                        <label><input type="radio" name="q7" value="raven"> Owl</label><br>
+                        <label><input type="radio" name="q7" value="huff"> Badger</label><br>
+                        <label><input type="radio" name="q7" value="slyth"> Snake</label><br>   
+                    </div>
+                
+                    <button type="button" onclick="showHouseResult()">Find My House</button>
+
+                </form>
+
+                <div id="result"></div>
+            </div>
+    </div>
+
+    <!-- Page 3 -->
+    <div class="page" id="page3">
+        <h1>🏆 Quidditch Role Selection</h1>
+
+        <div class="container">
+            <form id="quidditchForm">
+
+                <div class="question">
+                    <p>1. What is your biggest strength?</p>
+                    <label><input type="radio" name="q1" value="seeker"> Sharp focus</label><br>
+                    <label><input type="radio" name="q1" value="chaser"> Teamwork</label><br>
+                    <label><input type="radio" name="q1" value="beater"> Strength & aggression</label><br>
+                    <label><input type="radio" name="q1" value="keeper"> Responsibility</label><br>
+                </div>
+
+                <div class="question">
+                    <p>2. How do you handle pressure?</p>
+                    <label><input type="radio" name="q2" value="seeker"> Stay calm and focused</label><br>
+                    <label><input type="radio" name="q2" value="chaser"> Rely on team</label><br>
+                    <label><input type="radio" name="q2" value="beater"> Fight through it</label><br>
+                    <label><input type="radio" name="q2" value="keeper"> Defend and protect</label><br>
+                </div>
+
+                <div class="question">
+                    <p>3. What role do you prefer in a group?</p>
+                    <label><input type="radio" name="q3" value="seeker"> Independent player</label><br>
+                    <label><input type="radio" name="q3" value="chaser"> Active contributor</label><br>
+                    <label><input type="radio" name="q3" value="beater"> Protector</label><br>
+                    <label><input type="radio" name="q3" value="keeper"> Guardian</label><br>
+                </div>
+
+                <div class="question">
+                    <p>4. What motivates you most?</p>
+                    <label><input type="radio" name="q4" value="seeker"> Winning the game</label><br>
+                    <label><input type="radio" name="q4" value="chaser"> Scoring points</label><br>
+                    <label><input type="radio" name="q4" value="beater"> Defending teammates</label><br>
+                    <label><input type="radio" name="q4" value="keeper"> Preventing loss</label><br>
+                </div>
+
+                <button type="button" onclick="showQuidditchResult()">Find My Role</button>
+
+            </form>
+
+            <div id="quidditchResult"></div>
+        </div>
+    </div>
+
+    <!-- Page 4 -->
+    <div class="page" id="page4">
+        <h1>🪄 Discover Your Wand</h1>
+
+        <div class="container">
+            <form id="wandForm">
+
+                <div class="question">
+                    <p>1. What defines your inner nature?</p>
+                    <label><input type="radio" name="q1" value="oak"> Strong & protective</label><br>
+                    <label><input type="radio" name="q1" value="willow"> Gentle & healing</label><br>
+                    <label><input type="radio" name="q1" value="yew"> Mysterious & powerful</label><br>
+                </div>
+
+                <div class="question">
+                    <p>2. How do you deal with challenges?</p>
+                    <label><input type="radio" name="q2" value="oak"> Face them with strength</label><br>
+                    <label><input type="radio" name="q2" value="willow"> Adapt calmly</label><br>
+                    <label><input type="radio" name="q2" value="yew"> Use deep strategy</label><br>
+                </div>
+
+                <div class="question">
+                    <p>3. What is your magical core energy?</p>
+                    <label><input type="radio" name="q3" value="phoenix"> Independent & unique</label><br>
+                    <label><input type="radio" name="q3" value="dragon"> Bold & powerful</label><br>
+                    <label><input type="radio" name="q3" value="unicorn"> Pure & consistent</label><br>
+                </div>
+
+                <button type="button" onclick="showWandResult()">Reveal My Wand</button>
+
+            </form>
+
+            <div id="wandResult"></div>
+        </div>
+    </div>
+
+    <!-- Page 5 -->
+    <div class="page" id="page5">
+        <h1>✨ Discover Your Patronus</h1>
+
+        <div class="container">
+            <form id="patronusForm">
+
+                <div class="question">
+                    <p>1. What emotion drives you most?</p>
+                    <label><input type="radio" name="q1" value="dog"> Loyalty & protection</label><br>
+                    <label><input type="radio" name="q1" value="cat"> Independence & curiosity</label><br>
+                    <label><input type="radio" name="q1" value="stag"> Courage & leadership</label><br>
+                </div>
+
+                <div class="question">
+                    <p>2. How do you help others?</p>
+                    <label><input type="radio" name="q2" value="dog"> Stand by them always</label><br>
+                    <label><input type="radio" name="q2" value="cat"> Guide them in your own way</label><br>
+                    <label><input type="radio" name="q2" value="stag"> Lead them forward</label><br>
+                </div>
+
+                <div class="question">
+                    <p>3. What is your inner strength?</p>
+                    <label><input type="radio" name="q3" value="dog"> Devotion</label><br>
+                    <label><input type="radio" name="q3" value="cat"> Self-reliance</label><br>
+                    <label><input type="radio" name="q3" value="stag"> Bravery</label><br>
+                </div>
+
+                <button type="button" onclick="showPatronusResult()">Reveal My Patronus</button>
+
+            </form>
+
+            <div id="patronusResult"></div>
+        </div>
+    </div>
+
+    <!-- Page 6 -->
+    <div class="page" id="page6">
+        <h1>📚 Choose Your Favorite Subject</h1>
+
+        <div class="container">
+            <form id="subjectForm">
+
+                <div class="question">
+                    <p>1. What kind of magic excites you most?</p>
+                    <label><input type="radio" name="q1" value="potions"> Mixing and creating powerful brews</label><br>
+                    <label><input type="radio" name="q1" value="defense"> Fighting dark forces</label><br>
+                    <label><input type="radio" name="q1" value="charms"> Casting creative spells</label><br>
+                    <label><input type="radio" name="q1" value="transfiguration"> Transforming objects</label><br>
+                </div>
+
+                <div class="question">
+                    <p>2. What describes you best?</p>
+                    <label><input type="radio" name="q2" value="potions"> Patient & precise</label><br>
+                    <label><input type="radio" name="q2" value="defense"> Brave & action-oriented</label><br>
+                    <label><input type="radio" name="q2" value="charms"> Creative & expressive</label><br>
+                    <label><input type="radio" name="q2" value="transfiguration"> Intelligent & disciplined</label><br>
+                </div>
+
+                <div class="question">
+                    <p>3. What would you enjoy doing most?</p>
+                    <label><input type="radio" name="q3" value="potions"> Brewing unique potions</label><br>
+                    <label><input type="radio" name="q3" value="defense"> Practicing duels</label><br>
+                    <label><input type="radio" name="q3" value="charms"> Learning fun spells</label><br>
+                    <label><input type="radio" name="q3" value="transfiguration"> Mastering transformations</label><br>
+                </div>
+
+                <button type="button" onclick="showSubjectResult()">Reveal My Subject</button>
+
+            </form>
+
+            <div id="subjectResult"></div>
+        </div>
+    </div>
+
+    <!-- Page 7 -->
+    <div class="page" id="page7">
+        <h1>🔮 Your Future Career in the Wizarding World</h1>
+
+        <div class="container">
+            <form id="careerForm">
+
+                <div class="question">
+                    <p>1. What motivates you the most?</p>
+                    <label><input type="radio" name="q1" value="auror"> Protecting others</label><br>
+                    <label><input type="radio" name="q1" value="healer"> Helping and healing</label><br>
+                    <label><input type="radio" name="q1" value="professor"> Sharing knowledge</label><br>
+                    <label><input type="radio" name="q1" value="dark"> Gaining power</label><br>
+                </div>
+
+                <div class="question">
+                    <p>2. How do you handle conflict?</p>
+                    <label><input type="radio" name="q2" value="auror"> Face it bravely</label><br>
+                    <label><input type="radio" name="q2" value="healer"> Resolve peacefully</label><br>
+                    <label><input type="radio" name="q2" value="professor"> Analyze and guide</label><br>
+                    <label><input type="radio" name="q2" value="dark"> Take control at any cost</label><br>
+                </div>
+
+                <div class="question">
+                    <p>3. What kind of magic interests you?</p>
+                    <label><input type="radio" name="q3" value="auror"> Defensive spells</label><br>
+                    <label><input type="radio" name="q3" value="healer"> Healing magic</label><br>
+                    <label><input type="radio" name="q3" value="professor"> Advanced theory</label><br>
+                    <label><input type="radio" name="q3" value="dark"> Forbidden magic</label><br>
+                </div>
+
+                <button type="button" onclick="showCareerResult()">Reveal My Destiny</button>
+
+            </form>
+
+            <div id="careerResult"></div>
+        </div>
+    </div>
+
+    <!-- Final Result Page -->
+    <div class="page" id="resultPage">
+        <div class="profile-card">
+            <h1>🧙 Wizard Profile</h1>
+
+            <img id="schoolImg" class="profile-img">
+            <p><strong>School:</strong> <span id="finalSchool"></span></p>
+
+            <img id="houseImg" class="profile-img">
+            <p><strong>House:</strong> <span id="finalHouse"></span></p>
+
+            <p><strong>Quidditch Role:</strong> <span id="finalRole"></span></p>
+
+            <p><strong>Wand:</strong> <span id="finalWand"></span></p>
+
+            <p><strong>Patronus:</strong> <span id="finalPatronus"></span></p>
+
+            <p><strong>Favorite Subject:</strong> <span id="finalSubject"></span></p>
+
+            <p><strong>Career Path:</strong> <span id="finalCareer"></span></p>
+
+            <button onclick="restartJourney()">🔄 Restart</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
