@@ -1,10 +1,19 @@
 # 🧙 Wizard Journey
 
+<table>
+<tr>
+<td valign="middle">
+
 A wizard-themed, browser-based web experience built with plain HTML, CSS and JavaScript. Pick your path through a magical world of schools, houses, brooms and owls.
 
 🔮 **Live site:** [saptaparnadas-04.github.io/wizard-journey](https://saptaparnadas-04.github.io/wizard-journey/)
 
-<img src="hogwarts-crest.png" alt="Hogwarts crest" width="160" align="right" />
+</td>
+<td align="center" width="180">
+<img src="hogwarts-crest.png" alt="Hogwarts crest" width="160" />
+</td>
+</tr>
+</table>
 
 ## ✨ Features
 
