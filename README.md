@@ -82,6 +82,10 @@ Suggestions and improvements are welcome!
 3. Commit your changes: `git commit -m "Add my spell"`
 4. Push and open a Pull Request
 
+## 📄 License
+
+The source code is released under the [MIT License](LICENSE).
+
 ## ⚠️ Disclaimer
 
 This is a fan-made project for learning and fun. All wizarding-world names, crests and related trademarks belong to their respective owners. This project is not affiliated with or endorsed by them.
